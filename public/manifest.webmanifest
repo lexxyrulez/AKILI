@@ -1,0 +1,41 @@
+{
+    "name": "Akili – Michezo ya maswali kwa wanafunzi",
+    "short_name": "Akili",
+    "description": "Quiz games for NECTA, Cambridge and IB students in 12 subjects: play alone or live with the class with a PIN, challenge friends, weekly rankings and winners, and printable worksheets.",
+    "lang": "sw",
+    "start_url": "/dashboard",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#f7f7fc",
+    "theme_color": "#4f46e5",
+    "categories": [
+        "education",
+        "games"
+    ],
+    "icons": [
+        {
+            "src": "/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "/icon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}
